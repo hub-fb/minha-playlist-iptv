@@ -2645,7 +2645,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=1773
 https://2779f3f212034a048c3ecc93cba92e49.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-76-PATTRN-PLEX/mt/plex/76/hls/master/playlist.m3u8?ads.plex_token=y4Rf78msRg4_dQbMaoax&ads.plex_id=608a2c722957c9002c6a6179&ads.device_id=62274240-07e7-5d94-8dc8-ef68cf19e175&ads.dnt=0&ads.us_privacy=1---
 #EXTINF:-1 tvg-id="localnow_PBS Digital Studios" tvg-name="PBS Digital Studios | Local Now" tvg-logo="https://tvpmlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/70/01/04/USBB800001O7_20210525T051730.png" group-title="DOCUMENTÁRIOS EM INGLÊS",PBS Digital Studios | Local Now
 https://pbsdigitalstudios-live.localnowlive.com/v1/master/385c85a93929f94966d0fb186fc33b431e6f1eb9/DSP_61b9461c09bbcb320a08607d_pbsdigitalstudios-live/playlist.m3u8?ads.tag_id=localnow&ads.aml=1
-#EXTINF:-1 tvg-id="USBB800001O7" tvg-name="PBS Digital Studios" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB800001O7_20250325T020244SQUARE.png" group-title="DOCUMENTÁRIOS EM INGLÊS",PBS Digital Studios | Samsung
+#EXTINF:-1 tvg-id="USBB800001O7" tvg-name="PBS Digital Studios | Samsung" tvg-logo="https://tvpmlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/70/01/04/USBB800001O7_20210525T051730.png" group-title="DOCUMENTÁRIOS EM INGLÊS",PBS Digital Studios | Samsung
 https://dai2.xumo.com/xumocdn/p=samsung/amagi_hls_data_xumo1212A-samsungtvplus-pbs/CDN/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Rakuten Documentários | português e inglês" tvg-logo="https://i.imgur.com/QwPiPlI.png" group-title="DOCUMENTÁRIOS EM INGLÊS",Rakuten Documentários | português e inglês
 https://rakuten-documentaries-14-pt.samsung.wurl.tv/playlist.m3u8
@@ -3029,21 +3029,21 @@ https://ov.ottera.tv/live/master.m3u8?channel=jun_cg
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=1371
 #EXTINF:-1 tvg-id="" tvg-name="Extreme World Wrestling | fuso 2" tvg-logo="https://i.imgur.com/EHWFgjc.png" group-title="ESPORTES EM INGLÊS: LUTAS",Extreme World Wrestling | fuso 2
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=1372
-#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877" tvg-name="Fight Network" tvg-logo="https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png" group-title="ESPORTES EM INGLÊS: LUTAS",Fight Network | EUA
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877" tvg-name="Fight Network | EUA" tvg-logo="https://i.imgur.com/uPrDjp0.png" group-title="ESPORTES EM INGLÊS: LUTAS",Fight Network | EUA
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=566
-#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877" tvg-name="Fight Network" tvg-logo="https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png" group-title="ESPORTES EM INGLÊS: LUTAS",Fight Network | EUA 2
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877" tvg-name="Fight Network | EUA 2" tvg-logo="https://i.imgur.com/uPrDjp0.png" group-title="ESPORTES EM INGLÊS: LUTAS",Fight Network | EUA 2
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=778
-#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877" tvg-name="Fight Network" tvg-logo="https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png" group-title="ESPORTES EM INGLÊS: LUTAS",Fight Network | EUA 3
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877" tvg-name="Fight Network | EUA 3" tvg-logo="https://i.imgur.com/uPrDjp0.png" group-title="ESPORTES EM INGLÊS: LUTAS",Fight Network | EUA 3
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=683
-#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877" tvg-name="Fight Network" tvg-logo="https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png" group-title="ESPORTES EM INGLÊS: LUTAS",Fight Network | EUA 4
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877" tvg-name="Fight Network | EUA 4" tvg-logo="https://i.imgur.com/uPrDjp0.png" group-title="ESPORTES EM INGLÊS: LUTAS",Fight Network | EUA 4
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=965
-#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877" tvg-name="Fight Network" tvg-logo="https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png" group-title="ESPORTES EM INGLÊS: LUTAS",Fight Network | EUA 5
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877" tvg-name="Fight Network | EUA 5" tvg-logo="https://i.imgur.com/uPrDjp0.png" group-title="ESPORTES EM INGLÊS: LUTAS",Fight Network | EUA 5
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=781
-#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877" tvg-name="Fight Network" tvg-logo="https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png" group-title="ESPORTES EM INGLÊS: LUTAS",Fight Network | EUA 6
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877" tvg-name="Fight Network | EUA 6" tvg-logo="https://i.imgur.com/uPrDjp0.png" group-title="ESPORTES EM INGLÊS: LUTAS",Fight Network | EUA 6
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=831
-#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877" tvg-name="Fight Network" tvg-logo="https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png" group-title="ESPORTES EM INGLÊS: LUTAS",Fight Network | EUA 7
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877" tvg-name="Fight Network | EUA 7" tvg-logo="https://i.imgur.com/uPrDjp0.png" group-title="ESPORTES EM INGLÊS: LUTAS",Fight Network | EUA 7
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=857
-#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877" tvg-name="Fight Network" tvg-logo="https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png" group-title="ESPORTES EM INGLÊS: LUTAS",Fight Network | EUA 8
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877" tvg-name="Fight Network | EUA 8" tvg-logo="https://i.imgur.com/uPrDjp0.png" group-title="ESPORTES EM INGLÊS: LUTAS",Fight Network | EUA 8
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=921
 #EXTINF:-1 tvg-id="" tvg-name="FITE" tvg-logo="https://i.imgur.com/12rAqeP.png" group-title="ESPORTES EM INGLÊS: LUTAS",FITE
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2522
@@ -5677,7 +5677,7 @@ http://media.rtvutrecht.nl/live/rtvutrecht/rtvutrecht/index.m3u8
 https://www.youtube.com/@abcnewsaustralia/live
 #EXTINF:-1 tvg-id="Africanews.cg" tvg-name="Africanews" tvg-logo="https://i.imgur.com/xocvePC.png" group-title="NEWS",Africanews Ⓨ
 https://www.youtube.com/africanews/live
-#EXTINF:-1 tvg-id="IT23000034W" tvg-name="Al Jazeera" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT23000034W_20251118T015444SQUARE.png" group-title="NEWS",Al Jazeera
+#EXTINF:-1 tvg-id="IT23000034W" tvg-name="Al Jazeera" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT23000034W_20261202T005557SQUARE.png" group-title="NEWS",Al Jazeera
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-news-uk.png" group-title="NEWS",BBC News Ⓖ
 https://vs-hls-push-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/iptv_hd_abr_v1.m3u8
@@ -6451,7 +6451,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=1072
 https://dai2.xumo.com/amagi_hls_data_xumo1212A-rokugottalentglobal/CDN/playlist.m3u8?p=roku
 #EXTINF:-1 tvg-id="" tvg-name="Highway Thru Hell Channel | Canadá" tvg-logo="https://i.imgur.com/NrVoYML.png" group-title="REALITY SHOWS EM INGLÊS",Highway Thru Hell Channel | Canadá
 http://linear-120.frequency.stream/120/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="USBA300022JX" tvg-name="INFAST" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300022JX_20261201T052818SQUARE.png" group-title="REALITY SHOWS EM INGLÊS",InSight TV | Austrália
+#EXTINF:-1 tvg-id="USBA300022JX" tvg-name="IRONBOAR" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300022JX_20261201T052818SQUARE.png" group-title="REALITY SHOWS EM INGLÊS",InSight TV | Austrália
 https://insighttv-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="GBAJ42000023T" tvg-name="InSight TV | Brasil" tvg-logo="https://images.pluto.tv/channels/5f042bf0241c6f0007721021/colorLogoPNG.png" group-title="REALITY SHOWS EM INGLÊS",InSight TV | Brasil
 https://insight-samsungbrazil.amagi.tv/playlist.m3u8
