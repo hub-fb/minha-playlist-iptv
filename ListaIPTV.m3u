@@ -819,24 +819,8 @@ http://186.219.52.187/record_news/index.m3u8
 http://45.177.114.115/RECORD_NEWS/index.m3u8
 #EXTINF:-1 tvg-id="RecordNews.br@SD" tvg-name="Record News (720p)" tvg-logo="" group-title="BRAZIL",Record News (720p)
 https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
-#EXTINF:-1 tvg-id="RecordNews.br@SD" tvg-name="Record News (720p) [Geo-blocked]" tvg-logo="" group-title="BRAZIL",Record News (720p) [Geo-blocked]
-https://playplusnews-lh.akamaihd.net/i/pp_nws@377849/master.m3u8
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="BR - Record News" tvg-logo="https://iptv-epg.org/images/OzF7kxJ7GDpi4gIS5jhY7rTNJ6XaXw8QqUxazuN_pboR6a3cWUD3DShshABx9-O3nDbygJZiI898whmS57M4ijfaTLpLlYbaehnMSBQWsi0wirU" group-title="BRAZIL",Record News | RunTime Brasil
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5431
-#EXTINF:-1 tvg-id="RecordTVBelem.br@SD" tvg-name="Record TV Belem (720p) [Geo-blocked]" tvg-logo="" group-title="BRAZIL",Record TV Belem (720p) [Geo-blocked]
-https://playpluspa-lh.akamaihd.net/i/pp_pa@377468/index_720_av-p.m3u8
-#EXTINF:-1 tvg-id="RecordTVBrasilia.br@SD" tvg-name="Record TV Brasilia (720p) [Geo-blocked]" tvg-logo="" group-title="BRAZIL",Record TV Brasilia (720p) [Geo-blocked]
-https://playplusbsa-lh.akamaihd.net/i/pp_bsa@377860/index_720_av-p.m3u8
-#EXTINF:-1 tvg-id="RecordTVGoias.br@SD" tvg-name="Record TV Goias (720p) [Geo-blocked]" tvg-logo="" group-title="BRAZIL",Record TV Goias (720p) [Geo-blocked]
-https://playplusgoya-lh.akamaihd.net/i/pp_gna@377833/index_720_av-p.m3u8
-#EXTINF:-1 tvg-id="RecordTVItapoan.br@SD" tvg-name="Record TV Itapoan (720p) [Geo-blocked]" tvg-logo="" group-title="BRAZIL",Record TV Itapoan (720p) [Geo-blocked]
-https://playplussdr-lh.akamaihd.net/i/pp_sdr@377858/index_720_av-b.m3u8
-#EXTINF:-1 tvg-id="RecordTVRio.br@SD" tvg-name="Record TV Rio (720p) [Geo-blocked]" tvg-logo="" group-title="BRAZIL",Record TV Rio (720p) [Geo-blocked]
-https://playplusrjo-lh.akamaihd.net/i/pp_rj@377859/index_720_av-p.m3u8
-#EXTINF:-1 tvg-id="RecordRS.br@SD" tvg-name="Record TV RS (720p) [Geo-blocked]" tvg-logo="" group-title="BRAZIL",Record TV RS (720p) [Geo-blocked]
-https://playpluspoa-lh.akamaihd.net/i/pp_poa@377864/index_720_av-p.m3u8
-#EXTINF:-1 tvg-id="RecordTVSaoPaulo.br@SD" tvg-name="Record TV SP (720p) [Geo-blocked]" tvg-logo="" group-title="BRAZIL",Record TV SP (720p) [Geo-blocked]
-https://playplusspo-lh.akamaihd.net/i/pp_sp@350176/index_720_av-p.m3u8
 #EXTINF:-1 tvg-id="TVConquista.br" tvg-name="Record | TV Conquista | MT Brasil" tvg-logo="https://i.imgur.com/RDekR7e.png" group-title="BRAZIL",Record | TV Conquista | MT Brasil
 http://tvconquistalrv.duckdns.org:8080/hls/tvconquistalrv.m3u8
 #EXTINF:-1 tvg-id="Record.br@SD" tvg-name="RecordTV" tvg-logo="" group-title="BRAZIL",RecordTV
