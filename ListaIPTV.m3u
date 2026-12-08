@@ -1125,6 +1125,8 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=465
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=1296
 #EXTINF:-1 tvg-id="" tvg-name="Toon Googles TG Brasil | RunTime" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="BRAZIL",Toon Googles TG Brasil | RunTime
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5442
+#EXTINF:-1 tvg-id="TooncastBrasil.br@SD" tvg-name="Tooncast Brasil (480p)" tvg-logo="" group-title="BRAZIL",Tooncast Brasil (480p)
+https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
 #EXTINF:-1 tvg-id="TOPBarca.pl@SD" tvg-name="Top Barça (720p)" tvg-logo="" group-title="BRAZIL",Top Barça (720p)
 https://jmp2.uk/plu-6888ee858f4a4aa11feb9430.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Top Mix TV" tvg-logo="https://i.imgur.com/LuvJMBp.png" group-title="BRAZIL",Top Mix TV
