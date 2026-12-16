@@ -2987,7 +2987,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=1062
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=1999
 #EXTINF:-1 tvg-id="GBBA1500006H6" tvg-name="MotorRacing" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBA1500006H6_20250107T022613SQUARE.png" group-title="ESPORTES EM INGLÊS: AUTOMOBILISMO",MotorRacing
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2141
-#EXTINF:-1 tvg-id="ESBD3200001EG" tvg-name="Motorvision" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD3200001EG_20261215T040918SQUARE.png" group-title="ESPORTES EM INGLÊS: AUTOMOBILISMO",Motorvision
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-603fb593a99efc002dbf90e4" tvg-name="Motorvision" tvg-logo="http://images.pluto.tv/channels/60817e1aa6997500072d0d6d/colorLogoPNG.png" group-title="ESPORTES EM INGLÊS: AUTOMOBILISMO",Motorvision
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=443
 #EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-603fb593a99efc002dbf90e4" tvg-name="Motorvision 10" tvg-logo="http://images.pluto.tv/channels/60817e1aa6997500072d0d6d/colorLogoPNG.png" group-title="ESPORTES EM INGLÊS: AUTOMOBILISMO",Motorvision 10
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=846
@@ -7647,7 +7647,7 @@ https://aweencore-tcl.amagi.tv/playlist.m3u8
 https://aweencore-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="37eb732888614810b512fdd82604244e" tvg-name="Charge! | EUA" tvg-logo="https://i.imgur.com/0XsYNaC.png" group-title="VARIEDADES EM INGLÊS",Charge! | EUA
 https://content.uplynk.com/channel/37eb732888614810b512fdd82604244e.m3u8
-#EXTINF:-1 tvg-id="USBA300035FV" tvg-name="Circle" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300035FV_20240528T020917SQUARE.png" group-title="VARIEDADES EM INGLÊS",Circle | EUA
+#EXTINF:-1 tvg-id="USBA300035FV" tvg-name="Porchlight" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300035FV_20261216T005825SQUARE.png" group-title="VARIEDADES EM INGLÊS",Circle | EUA
 https://circle-roku.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CNB American" tvg-logo="https://i.imgur.com/6aTV1bY.png" group-title="VARIEDADES EM INGLÊS",CNB American
 https://5cf4a2c2512a2.streamlock.net/tvcnbamerican/tvcnbamerican/chunklist.m3u8
