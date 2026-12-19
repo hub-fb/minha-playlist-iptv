@@ -3185,6 +3185,8 @@ https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b
 https://reuters-reutersnow-1-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RevnTV.us" tvg-name="Rev'n" tvg-logo="https://i.imgur.com/VUhqVgG.png" group-title="ESTADOS UNIDOS",Rev'n
 https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/Revn/index.m3u8
+#EXTINF:-1 tvg-id="RiahTV.us" tvg-name="Riah TV" tvg-logo="https://riahstudio.github.io/riah-tv/logo-512.png" group-title="ESTADOS UNIDOS",Riah TV
+https://tv.riahstudio.com/live.m3u8
 #EXTINF:-1 tvg-id="DUMMYstadium" tvg-name="Stadium" tvg-logo="" group-title="ESTADOS UNIDOS",Stadium
 https://bcovlive-a.akamaihd.net/e64d564b9275484f85981d8c146fb915/us-east-1/5994000126001/profile_1/976f34cf5a614518b7b539cbf9812080/chunklist_ssaiV.m3u8
 #EXTINF:-1 tvg-id="StrykTV.us" tvg-name="Stryk TV" tvg-logo="https://stryktv.com/wp-content/uploads/2021/08/StrykTV-MTS.png" group-title="ESTADOS UNIDOS",Stryk TV
@@ -3350,9 +3352,11 @@ http://145.239.5.177/315/index.m3u8
 #EXTINF:-1 tvg-id="TMC.fr" tvg-name="TMC" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/a/a8/TMC_logo_2016.svg/500px-TMC_logo_2016.svg.png" group-title="FRANCE",TMC
 http://151.80.18.177:86/TMC/index.m3u8
 #EXTINF:-1 tvg-id="TVAlsace.fr" tvg-name="TV Alsace" tvg-logo="https://i.imgur.com/zaJDEOv.png" group-title="FRANCE",TV Alsace
-http://194.163.157.137:8080/hls/radioalsace.m3u8
+https://tvs.kasumay.international/hls/radioalsace.m3u8
+#EXTINF:-1 tvg-id="TVAlsaceInternational.fr" tvg-name="TV Alsace International" tvg-logo="https://i.imgur.com/Xk7g2bW.png" group-title="FRANCE",TV Alsace International
+https://tvs.kasumay.international/hls/radioalsaceintl.m3u8
 #EXTINF:-1 tvg-id="TVMulhouse.fr" tvg-name="TV Mulhouse" tvg-logo="https://i.imgur.com/4esQG8H.png" group-title="FRANCE",TV Mulhouse
-http://194.163.157.137:8080/hls/radiomulhouse.m3u8
+https://tvs.kasumay.international/hls/radiomulhouse.m3u8
 #EXTINF:-1 tvg-id="TV5MondeEurope.fr" tvg-name="TV5 Monde Europe" tvg-logo="https://i.imgur.com/uPmwTo9.png" group-title="FRANCE",TV5 Monde Europe
 https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/index.m3u8
 #EXTINF:-1 tvg-id="TV5MondeFranceBelgiumSwitzerland.fr" tvg-name="TV5 Monde FBS" tvg-logo="https://i.imgur.com/uPmwTo9.png" group-title="FRANCE",TV5 Monde FBS
@@ -3895,18 +3899,30 @@ https://www.youtube.com/@mirrornow/live
 https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8
 #EXTINF:-1 tvg-id="INBC2800006GF" tvg-name="NDTV Profit" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBC2800006GF_20260623T015329SQUARE.png" group-title="INDIA",NDTV Profit
 https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8
+#EXTINF:-1 tvg-id="INBD25000081V" tvg-name="News18 Bangla" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD25000081V_20260623T015422SQUARE.png" group-title="INDIA",News18 Bangla
+https://nw18live.cdn.jio.com/bpk-tv/News18_Bangla_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="News18.com" tvg-name="News18 Bihar Jharkhand" tvg-logo="https://dtil.tmsimg.com/assets/s143608_ld_h9_aa.png" group-title="INDIA",News18 Bihar Jharkhand
+https://nw18live.cdn.jio.com/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="INBD2500009DK" tvg-name="News18 Gujarati" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD2500009DK_20260623T015427SQUARE.png" group-title="INDIA",News18 Gujarati
+https://nw18live.cdn.jio.com/bpk-tv/News18_Gujarati_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="News18.com" tvg-name="News18 India" tvg-logo="https://i.imgur.com/BR4BUAw.png" group-title="INDIA",News18 India Ⓨ
 https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="INBD2500012V1" tvg-name="News18 Kannada" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD2500012V1_20260623T015438SQUARE.png" group-title="INDIA",News18 Kannada
 https://nw18live.cdn.jio.com/bpk-tv/News18_Kannada_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="News18.com" tvg-name="News18 Kerala" tvg-logo="https://dtil.tmsimg.com/assets/s143613_ld_h15_aa.png" group-title="INDIA",News18 Kerala
+https://nw18live.cdn.jio.com/bpk-tv/News18_Kerala_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="News18.com" tvg-name="News18 Lokmat" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/82/News18Lokmatlogos.jpg" group-title="INDIA",News18 Lokmat
 https://nw18live.cdn.jio.com/bpk-tv/News18_Lokmat_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="News18.com" tvg-name="News18 Marathi" tvg-logo="https://i.imgur.com/orxCvCa.png" group-title="INDIA",News18 Marathi Ⓨ
 https://www.youtube.com/@News18Marathi/live
+#EXTINF:-1 tvg-id="INBD2500013ID" tvg-name="News18 Odia" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD2500013ID_20260623T015450SQUARE.png" group-title="INDIA",News18 Odia
+https://nw18live.cdn.jio.com/bpk-tv/News18_Odia_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="News18.com" tvg-name="News18 Rajasthan" tvg-logo="https://dtil.tmsimg.com/assets/s143618_ld_h9_aa.png" group-title="INDIA",News18 Rajasthan
+https://nw18live.cdn.jio.com/bpk-tv/News18_Rajasthan_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="News18.com" tvg-name="News18 Telugu" tvg-logo="https://i.imgur.com/NsieorM.jpeg" group-title="INDIA",News18 Telugu Ⓨ
 https://www.youtube.com/@News18Telugu/live
-#EXTINF:-1 tvg-id="News18.com" tvg-name="News18 UP Uttarakhand" tvg-logo="https://i.imgur.com/nKwoe8n.png" group-title="INDIA",News18 UP Uttarakhand Ⓨ
-https://www.youtube.com/@News18UPUttarakhand/live
+#EXTINF:-1 tvg-id="News18.com" tvg-name="News18 UP Uttarakhand" tvg-logo="https://i.imgur.com/nKwoe8n.png" group-title="INDIA",News18 UP Uttarakhand
+https://nw18live.cdn.jio.com/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="news24online.com" tvg-name="News24" tvg-logo="https://i.imgur.com/N5BbEek.jpeg" group-title="INDIA",News24 Ⓨ
 https://www.youtube.com/@News24thinkfirst/live
 #EXTINF:-1 tvg-id="RepublicBharat.in" tvg-name="Republic Bharat" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Republic_Bharat_logo.svg/500px-Republic_Bharat_logo.svg.png" group-title="INDIA",Republic Bharat Ⓨ
@@ -4283,6 +4299,8 @@ https://5d94523502c2d.streamlock.net/home/mystream/playlist.m3u8
 https://5d94523502c2d.streamlock.net/alsharqiyalive/mystream/playlist.m3u8
 #EXTINF:-1 tvg-id="AlabbassiaTV.iq" tvg-name="Alabbassia TV" tvg-logo="https://i.imgur.com/BPyrjO5.png" group-title="IRAQ",Alabbassia TV
 https://stream.alabbassia.com/live/alabbassia/index.m3u8
+#EXTINF:-1 tvg-id="AlawlaTV.iq" tvg-name="Alawla TV" tvg-logo="https://alawla.tv/logo.png" group-title="IRAQ",Alawla TV
+https://live.alawla.tv/hls/stream.m3u8
 #EXTINF:-1 tvg-id="DijlahTarab.iq" tvg-name="Dijlah Tarab" tvg-logo="https://i.imgur.com/2SBjjBQ.png" group-title="IRAQ",Dijlah Tarab
 https://ghaasiflu.online/tarab/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="DijlahTV.iq" tvg-name="Dijlah TV" tvg-logo="https://i.imgur.com/FJEeYiz.png" group-title="IRAQ",Dijlah TV
@@ -6867,6 +6885,8 @@ http://a3live-lh.akamaihd.net/i/mghds/geomega_1@328914/master.m3u8
 https://streaming013.gestec-video.com/hls/negociostv.m3u8
 #EXTINF:-1 tvg-id="Neox.es" tvg-name="Neox" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/neox-es.png" group-title="SPAIN",Neox Ⓢ
 http://a3live-lh.akamaihd.net/i/nxhds/geoneox_1@35261/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="OcioNews TV" tvg-logo="https://tv.ocionews.com/core/modules/ocionews-tv-platform/assets/channel-logos-cwv/OcioNews-TV-150i.webp?v=20261022" group-title="SPAIN",OcioNews TV
+https://stream.ocionews.com/ocionews/index.m3u8
 #EXTINF:-1 tvg-id="ParamountNetwork.es" tvg-name="Paramount Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/500px-Paramount_Network.svg.png" group-title="SPAIN",Paramount Network
 https://jmp2.uk/plu-68d566603d3a9580eb461251.m3u8
 #EXTINF:-1 tvg-id="RNE.es" tvg-name="RNE para todos" tvg-logo="https://graph.facebook.com/radionacionalrne/picture?width=200&height=200" group-title="SPAIN",RNE para todos
